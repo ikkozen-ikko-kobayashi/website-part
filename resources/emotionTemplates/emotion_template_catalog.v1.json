@@ -1,264 +1,307 @@
 {
-  "catalogVersion": "2026-07-22",
+  "catalogVersion": "2026-07-23",
   "schemaVersion": 3,
   "slots": [
     {
       "slotId": "anger",
       "icon": "😡",
       "label": "怒り",
-      "supportsIntensity": true
+      "supportsIntensity": true,
+      "sortOrder": "asc"
     },
     {
       "slotId": "anxious",
       "icon": "😰",
       "label": "不安",
-      "supportsIntensity": true
+      "supportsIntensity": true,
+      "sortOrder": "asc"
     },
     {
       "slotId": "blue",
       "icon": "😔",
       "label": "しゅん",
-      "supportsIntensity": true
+      "supportsIntensity": true,
+      "sortOrder": "asc"
     },
     {
       "slotId": "burnout",
       "icon": "😵",
       "label": "ヘトヘト",
-      "supportsIntensity": true
+      "supportsIntensity": true,
+      "sortOrder": "asc"
     },
     {
       "slotId": "calm",
       "icon": "😊",
       "label": "おだやか",
-      "supportsIntensity": true
+      "supportsIntensity": true,
+      "sortOrder": "desc"
     },
     {
       "slotId": "drained",
       "icon": "😫",
       "label": "ぐったり",
-      "supportsIntensity": true
+      "supportsIntensity": true,
+      "sortOrder": "asc"
     },
     {
       "slotId": "excited",
       "icon": "🤩",
       "label": "わくわく",
-      "supportsIntensity": true
+      "supportsIntensity": true,
+      "sortOrder": "desc"
     },
     {
       "slotId": "excited2",
       "icon": "😆",
       "label": "わくわく",
-      "supportsIntensity": true
+      "supportsIntensity": true,
+      "sortOrder": "desc"
     },
     {
       "slotId": "fear",
       "icon": "😨",
       "label": "こわい",
-      "supportsIntensity": true
+      "supportsIntensity": true,
+      "sortOrder": "asc"
     },
     {
       "slotId": "focused",
       "icon": "🤔",
       "label": "集中",
-      "supportsIntensity": true
+      "supportsIntensity": true,
+      "sortOrder": "asc"
     },
     {
       "slotId": "gloomy",
       "icon": "😞",
       "label": "どんより",
-      "supportsIntensity": true
+      "supportsIntensity": true,
+      "sortOrder": "asc"
     },
     {
       "slotId": "gloomy2",
       "icon": "😞",
       "label": "おちこみ",
-      "supportsIntensity": true
+      "supportsIntensity": true,
+      "sortOrder": "asc"
     },
     {
       "slotId": "happy",
       "icon": "🥰",
       "label": "しあわせ",
-      "supportsIntensity": true
+      "supportsIntensity": true,
+      "sortOrder": "desc"
     },
     {
       "slotId": "hazy",
       "icon": "😶‍🌫️",
       "label": "ぼんやり",
-      "supportsIntensity": true
+      "supportsIntensity": true,
+      "sortOrder": "desc"
     },
     {
       "slotId": "irritated",
       "icon": "😤",
       "label": "イライラ",
-      "supportsIntensity": true
+      "supportsIntensity": true,
+      "sortOrder": "asc"
     },
     {
       "slotId": "joy",
       "icon": "😆",
       "label": "喜び",
-      "supportsIntensity": true
+      "supportsIntensity": true,
+      "sortOrder": "desc"
     },
     {
       "slotId": "joyful",
       "icon": "😄",
       "label": "たのしい",
-      "supportsIntensity": true
+      "supportsIntensity": true,
+      "sortOrder": "desc"
     },
     {
       "slotId": "joyful2",
       "icon": "😄",
       "label": "楽しい",
-      "supportsIntensity": true
+      "supportsIntensity": true,
+      "sortOrder": "desc"
     },
     {
       "slotId": "leisurely",
       "icon": "🙂",
       "label": "ゆったり",
-      "supportsIntensity": true
+      "supportsIntensity": true,
+      "sortOrder": "desc"
     },
     {
       "slotId": "leisurely2",
       "icon": "😪",
       "label": "ゆったり",
-      "supportsIntensity": true
+      "supportsIntensity": true,
+      "sortOrder": "desc"
     },
     {
       "slotId": "mellow",
       "icon": "🫠",
       "label": "まったり",
-      "supportsIntensity": true
+      "supportsIntensity": true,
+      "sortOrder": "desc"
     },
     {
       "slotId": "muddy",
       "icon": "🫤",
       "label": "もやもや",
-      "supportsIntensity": true
+      "supportsIntensity": true,
+      "sortOrder": "asc"
     },
     {
       "slotId": "muddy2",
       "icon": "😔",
       "label": "もやもや",
-      "supportsIntensity": true
+      "supportsIntensity": true,
+      "sortOrder": "asc"
     },
     {
       "slotId": "none",
       "icon": "😐",
       "label": "無",
-      "supportsIntensity": false
+      "supportsIntensity": false,
+      "sortOrder": "asc"
     },
     {
       "slotId": "ordinary",
       "icon": "😐",
       "label": "ふつう",
-      "supportsIntensity": false
+      "supportsIntensity": false,
+      "sortOrder": "asc"
     },
     {
       "slotId": "refreshed",
       "icon": "😮‍💨",
       "label": "すっきり",
-      "supportsIntensity": true
+      "supportsIntensity": true,
+      "sortOrder": "desc"
     },
     {
       "slotId": "refreshed2",
       "icon": "😌",
       "label": "すっきり",
-      "supportsIntensity": true
+      "supportsIntensity": true,
+      "sortOrder": "desc"
     },
     {
       "slotId": "relaxed",
       "icon": "😌",
       "label": "リラックス",
-      "supportsIntensity": true
+      "supportsIntensity": true,
+      "sortOrder": "desc"
     },
     {
       "slotId": "relieved",
       "icon": "😌",
       "label": "ほっとする",
-      "supportsIntensity": true
+      "supportsIntensity": true,
+      "sortOrder": "desc"
     },
     {
       "slotId": "relieved2",
       "icon": "☺️",
       "label": "安心",
-      "supportsIntensity": true
+      "supportsIntensity": true,
+      "sortOrder": "desc"
     },
     {
       "slotId": "restless",
       "icon": "😰",
       "label": "そわそわ",
-      "supportsIntensity": true
+      "supportsIntensity": true,
+      "sortOrder": "asc"
     },
     {
       "slotId": "sad",
       "icon": "😢",
       "label": "かなしい",
-      "supportsIntensity": true
+      "supportsIntensity": true,
+      "sortOrder": "asc"
     },
     {
       "slotId": "sad2",
       "icon": "😭",
       "label": "かなしい",
-      "supportsIntensity": true
+      "supportsIntensity": true,
+      "sortOrder": "asc"
     },
     {
       "slotId": "sadness",
       "icon": "😢",
       "label": "哀しみ",
-      "supportsIntensity": true
+      "supportsIntensity": true,
+      "sortOrder": "asc"
     },
     {
       "slotId": "serene",
       "icon": "☺️",
       "label": "やすらぎ",
-      "supportsIntensity": true
+      "supportsIntensity": true,
+      "sortOrder": "desc"
     },
     {
       "slotId": "sleepy",
       "icon": "😪",
       "label": "ねむい",
-      "supportsIntensity": true
+      "supportsIntensity": true,
+      "sortOrder": "desc"
     },
     {
       "slotId": "sleepy2",
       "icon": "😪",
       "label": "眠気",
-      "supportsIntensity": true
+      "supportsIntensity": true,
+      "sortOrder": "desc"
     },
     {
       "slotId": "smile",
       "icon": "😊",
       "label": "にこにこ",
-      "supportsIntensity": true
+      "supportsIntensity": true,
+      "sortOrder": "desc"
     },
     {
       "slotId": "smile2",
       "icon": "😊",
       "label": "微笑み",
-      "supportsIntensity": true
+      "supportsIntensity": true,
+      "sortOrder": "desc"
     },
     {
       "slotId": "surprised",
       "icon": "😲",
       "label": "びっくり",
-      "supportsIntensity": true
+      "supportsIntensity": true,
+      "sortOrder": "asc"
     },
     {
       "slotId": "tense",
       "icon": "😬",
       "label": "緊張",
-      "supportsIntensity": true
+      "supportsIntensity": true,
+      "sortOrder": "asc"
     },
     {
       "slotId": "tired",
       "icon": "😫",
       "label": "疲れた",
-      "supportsIntensity": true
+      "supportsIntensity": true,
+      "sortOrder": "asc"
     },
     {
       "slotId": "upbeat",
       "icon": "😃",
       "label": "うきうき",
-      "supportsIntensity": true
+      "supportsIntensity": true,
+      "sortOrder": "desc"
     }
   ],
   "templates": [
@@ -295,62 +338,6 @@
           "slotId": "none",
           "row": 1,
           "col": 5
-        }
-      ]
-    },
-    {
-      "templateCode": "nozaki_3x3",
-      "title": "野崎先生案3×3",
-      "gridRows": 3,
-      "gridCols": 3,
-      "questionText": "いまの状態に近いのは？",
-      "axisLeftLabel": "不快寄り",
-      "axisRightLabel": "快適寄り",
-      "cells": [
-        {
-          "slotId": "tense",
-          "row": 1,
-          "col": 1
-        },
-        {
-          "slotId": "focused",
-          "row": 1,
-          "col": 2
-        },
-        {
-          "slotId": "joyful2",
-          "row": 1,
-          "col": 3
-        },
-        {
-          "slotId": "anxious",
-          "row": 2,
-          "col": 1
-        },
-        {
-          "slotId": "ordinary",
-          "row": 2,
-          "col": 2
-        },
-        {
-          "slotId": "relieved2",
-          "row": 2,
-          "col": 3
-        },
-        {
-          "slotId": "tired",
-          "row": 3,
-          "col": 1
-        },
-        {
-          "slotId": "sleepy2",
-          "row": 3,
-          "col": 2
-        },
-        {
-          "slotId": "relaxed",
-          "row": 3,
-          "col": 3
         }
       ]
     },
@@ -690,6 +677,62 @@
           "slotId": "serene",
           "row": 5,
           "col": 5
+        }
+      ]
+    },
+    {
+      "templateCode": "nozaki_3x3",
+      "title": "野崎先生案3×3",
+      "gridRows": 3,
+      "gridCols": 3,
+      "questionText": "いまの状態に近いのは？",
+      "axisLeftLabel": "不快寄り",
+      "axisRightLabel": "快適寄り",
+      "cells": [
+        {
+          "slotId": "tense",
+          "row": 1,
+          "col": 1
+        },
+        {
+          "slotId": "focused",
+          "row": 1,
+          "col": 2
+        },
+        {
+          "slotId": "joyful2",
+          "row": 1,
+          "col": 3
+        },
+        {
+          "slotId": "anxious",
+          "row": 2,
+          "col": 1
+        },
+        {
+          "slotId": "ordinary",
+          "row": 2,
+          "col": 2
+        },
+        {
+          "slotId": "relieved2",
+          "row": 2,
+          "col": 3
+        },
+        {
+          "slotId": "tired",
+          "row": 3,
+          "col": 1
+        },
+        {
+          "slotId": "sleepy2",
+          "row": 3,
+          "col": 2
+        },
+        {
+          "slotId": "relaxed",
+          "row": 3,
+          "col": 3
         }
       ]
     }
