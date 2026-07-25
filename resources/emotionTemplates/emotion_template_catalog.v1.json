@@ -342,31 +342,31 @@
       ]
     },
     {
-      "templateCode": "soft_3x3",
-      "title": "やわらかい3×3",
+      "templateCode": "nozaki_3x3",
+      "title": "野崎先生案3×3",
       "gridRows": 3,
       "gridCols": 3,
       "questionText": "いまの状態に近いのは？",
-      "axisLeftLabel": "",
-      "axisRightLabel": "",
+      "axisLeftLabel": "不快寄り",
+      "axisRightLabel": "快適寄り",
       "cells": [
         {
-          "slotId": "irritated",
+          "slotId": "tense",
           "row": 1,
           "col": 1
         },
         {
-          "slotId": "muddy2",
+          "slotId": "focused",
           "row": 1,
           "col": 2
         },
         {
-          "slotId": "gloomy",
+          "slotId": "joyful2",
           "row": 1,
           "col": 3
         },
         {
-          "slotId": "restless",
+          "slotId": "anxious",
           "row": 2,
           "col": 1
         },
@@ -376,22 +376,22 @@
           "col": 2
         },
         {
-          "slotId": "leisurely2",
+          "slotId": "relieved2",
           "row": 2,
           "col": 3
         },
         {
-          "slotId": "excited2",
+          "slotId": "tired",
           "row": 3,
           "col": 1
         },
         {
-          "slotId": "refreshed2",
+          "slotId": "sleepy2",
           "row": 3,
           "col": 2
         },
         {
-          "slotId": "calm",
+          "slotId": "relaxed",
           "row": 3,
           "col": 3
         }
@@ -677,62 +677,6 @@
           "slotId": "serene",
           "row": 5,
           "col": 5
-        }
-      ]
-    },
-    {
-      "templateCode": "nozaki_3x3",
-      "title": "野崎先生案3×3",
-      "gridRows": 3,
-      "gridCols": 3,
-      "questionText": "いまの状態に近いのは？",
-      "axisLeftLabel": "不快寄り",
-      "axisRightLabel": "快適寄り",
-      "cells": [
-        {
-          "slotId": "tense",
-          "row": 1,
-          "col": 1
-        },
-        {
-          "slotId": "focused",
-          "row": 1,
-          "col": 2
-        },
-        {
-          "slotId": "joyful2",
-          "row": 1,
-          "col": 3
-        },
-        {
-          "slotId": "anxious",
-          "row": 2,
-          "col": 1
-        },
-        {
-          "slotId": "ordinary",
-          "row": 2,
-          "col": 2
-        },
-        {
-          "slotId": "relieved2",
-          "row": 2,
-          "col": 3
-        },
-        {
-          "slotId": "tired",
-          "row": 3,
-          "col": 1
-        },
-        {
-          "slotId": "sleepy2",
-          "row": 3,
-          "col": 2
-        },
-        {
-          "slotId": "relaxed",
-          "row": 3,
-          "col": 3
         }
       ]
     }
