@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026年香林院忘年会　屋形船 待ち合わせ場所、および乗り場までの道案内</title>
+<meta name="description" content="JR田町駅からムスブ田町の待ち合わせ場所、屋形船乗り場までの道案内">
+<style>
+  :root {
+    --bg: #f3f6f2;
+    --card: #ffffff;
+    --text: #222;
+    --muted: #6b6560;
+    --accent: #2f7d4a;
+    --accent-soft: #e0f0e5;
+    --meet: #a86f00;
+    --meet-soft: #fbefd5;
+    --line: #dce5dc;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1a1816;
+      --card: #252220;
+      --text: #eee;
+      --muted: #a59d95;
+      --accent: #2f8a52;
+      --accent-soft: #1f3526;
+      --meet: #e0a94a;
+      --meet-soft: #3a2f1a;
+      --line: #3a3531;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", Meiryo, sans-serif;
+    line-height: 1.7;
+    -webkit-text-size-adjust: 100%;
+  }
+  header {
+    background: var(--accent);
+    color: #fff;
+    padding: 28px 16px 24px;
+    text-align: center;
+  }
+  header .date { font-size: 0.9rem; opacity: .9; letter-spacing: .05em; }
+  header h1 { margin: 4px 0 6px; font-size: 1.5rem; line-height: 1.4; }
+  header p { margin: 0; font-size: 0.95rem; opacity: .95; }
+  main { max-width: 720px; margin: 0 auto; padding: 16px 16px 48px; }
+
+  .summary {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 14px 16px;
+    margin-bottom: 20px;
+    font-size: 0.95rem;
+  }
+  .summary h2 { font-size: 1rem; margin: 0 0 6px; }
+  .summary ol { margin: 0; padding-left: 1.3em; }
+  .summary a { color: inherit; }
+
+  .section-title {
+    display: flex; align-items: center; gap: 8px;
+    font-size: 1.1rem; margin: 32px 0 12px;
+    padding-bottom: 6px; border-bottom: 2px solid var(--accent);
+  }
+  .section-title.meet { border-color: var(--meet); }
+
+  .step {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    overflow: hidden;
+    margin-bottom: 16px;
+  }
+  .step .text {
+    display: flex; gap: 12px; align-items: flex-start;
+    padding: 12px 14px;
+  }
+  .num {
+    flex: none;
+    width: 32px; height: 32px; border-radius: 50%;
+    background: var(--accent); color: #fff;
+    display: grid; place-items: center;
+    font-weight: 700; font-size: 0.95rem;
+    margin-top: 1px;
+  }
+  .step p { margin: 0; font-size: 1.02rem; font-weight: 600; }
+  .step img {
+    display: block; width: 100%; height: auto;
+    border-top: 1px solid var(--line);
+    cursor: zoom-in;
+    background: var(--line);
+  }
+  .step img + img { border-top: 4px solid var(--card); }
+
+  .step.meet { border: 2px solid var(--meet); }
+  .step.meet .num { background: var(--meet); }
+  .badge {
+    display: inline-block; font-size: 0.75rem; font-weight: 700;
+    background: var(--meet-soft); color: var(--meet);
+    border-radius: 999px; padding: 1px 10px; margin-bottom: 4px;
+  }
+  .step.goal { border: 2px solid var(--accent); }
+  .step.goal .badge { background: var(--accent-soft); color: var(--accent); }
+
+  footer { text-align: center; color: var(--muted); font-size: 0.85rem; padding: 0 16px 32px; }
+
+  /* lightbox */
+  .lightbox {
+    position: fixed; inset: 0; background: rgba(0,0,0,.9);
+    display: none; align-items: center; justify-content: center;
+    z-index: 10; cursor: zoom-out; padding: 12px;
+  }
+  .lightbox.open { display: flex; }
+  .lightbox img { max-width: 100%; max-height: 100%; object-fit: contain; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="date">2026年12月5日（土）</div>
+  <h1>2026年香林院忘年会<br>屋形船 待ち合わせ場所、および乗り場までの道案内</h1>
+  <p>JR田町駅 → ムスブ田町（待ち合わせ）→ 乗り場</p>
+</header>
+
+<main>
+  <div class="summary">
+    <h2>ルートの概要</h2>
+    <ol>
+      <li><a href="#station">田町駅から歩道橋でムスブ田町へ</a></li>
+      <li><a href="#meet">プロント右側で待ち合わせ</a></li>
+      <li><a href="#boat">エレベーターで1Fへ降りて乗り場へ</a></li>
+    </ol>
+  </div>
+
+  <h2 class="section-title" id="station">1. 田町駅 → ムスブ田町</h2>
+
+  <div class="step">
+    <div class="text"><span class="num">1</span>
+      <p>JR田町駅の改札（2F）から<strong>芝浦口（東口）</strong>を出ます。</p></div>
+    <img src="images/IMG_4865.jpeg" alt="JR田町駅 芝浦口（東口）の案内表示" loading="lazy">
+  </div>
+
+  <div class="step">
+    <div class="text"><span class="num">2</span>
+      <p>2Fの歩道橋を<strong>ムスブ田町方面</strong>に進みます。</p></div>
+    <img src="images/IMG_4866.jpeg" alt="周辺地図（待ち合わせ場所の位置）" loading="lazy">
+  </div>
+
+  <div class="step">
+    <div class="text"><span class="num">3</span>
+      <p>駅を出たら、歩道橋をまっすぐ進みます。</p></div>
+    <img src="images/IMG_4885.jpeg" alt="田町駅東口を出たところの歩道橋" loading="lazy">
+    <img src="images/IMG_4884.jpeg" alt="歩道橋を進む" loading="lazy">
+  </div>
+
+  <div class="step">
+    <div class="text"><span class="num">4</span>
+      <p>そのまま歩道橋を直進し、ムスブ田町へ入ります。</p></div>
+    <img src="images/IMG_4883.jpeg" alt="ムスブ田町へ続く歩道橋" loading="lazy">
+  </div>
+
+  <h2 class="section-title meet" id="meet">2. 待ち合わせ場所</h2>
+
+  <div class="step">
+    <div class="text"><span class="num">5</span>
+      <p>ムスブ田町の中をまっすぐ進むと<strong>プロント</strong>が見えるので、その<strong>右側</strong>で待ち合わせです。</p></div>
+    <img src="images/IMG_4867.jpeg" alt="ムスブ田町2Fフロアマップ（プロント・待ち合わせ・エレベーターの位置）" loading="lazy">
+  </div>
+
+  <div class="step meet">
+    <div class="text"><span class="num">★</span>
+      <div><span class="badge">待ち合わせ場所</span>
+      <p>ここで集合します。</p></div></div>
+    <img src="images/IMG_4879.jpeg" alt="待ち合わせ場所" loading="lazy">
+  </div>
+
+  <div class="step">
+    <div class="text"><span class="num">6</span>
+      <p>左側がプロントです。</p></div>
+    <img src="images/IMG_4868.jpeg" alt="左側にプロント" loading="lazy">
+  </div>
+
+  <h2 class="section-title" id="boat">3. 屋形船乗り場へ</h2>
+
+  <div class="step">
+    <div class="text"><span class="num">7</span>
+      <p>エレベーターへ向かいます。</p></div>
+    <img src="images/IMG_4880.jpeg" alt="エレベーターへ向かう通路" loading="lazy">
+  </div>
+
+  <div class="step">
+    <div class="text"><span class="num">8</span>
+      <p>エレベーターで<strong>2F → 1F</strong>へ降ります。</p></div>
+    <img src="images/IMG_4877.jpeg" alt="ムスブ田町のエレベーター" loading="lazy">
+    <img src="images/IMG_4872.jpeg" alt="エレベーター内" loading="lazy">
+  </div>
+
+  <div class="step">
+    <div class="text"><span class="num">9</span>
+      <p>エレベーターを降りて<strong>右側</strong>へ。</p></div>
+    <img src="images/IMG_4881.jpeg" alt="エレベーターを降りて右へ" loading="lazy">
+  </div>
+
+  <div class="step">
+    <div class="text"><span class="num">10</span>
+      <p>まっすぐ行くと、<strong>右側に入り口</strong>があります。</p></div>
+    <img src="images/IMG_4882.jpeg" alt="まっすぐ進んだ先の右側に入り口" loading="lazy">
+  </div>
+
+  <div class="step goal">
+    <div class="text"><span class="num">11</span>
+      <div><span class="badge">ゴール</span>
+      <p>入り口から屋形船へ。</p></div></div>
+    <img src="images/IMG_4873.jpeg" alt="乗り場の入り口" loading="lazy">
+    <img src="images/IMG_4874.jpeg" alt="屋形船" loading="lazy">
+    <img src="images/IMG_4875.jpeg" alt="屋形船" loading="lazy">
+  </div>
+</main>
+
+<footer>写真をタップすると拡大表示します</footer>
+
+<div class="lightbox" id="lightbox"><img alt=""></div>
+<script>
+  const lb = document.getElementById('lightbox');
+  const lbImg = lb.querySelector('img');
+  document.querySelectorAll('.step img').forEach(img => {
+    img.addEventListener('click', () => {
+      lbImg.src = img.src; lbImg.alt = img.alt;
+      lb.classList.add('open');
+    });
+  });
+  lb.addEventListener('click', () => lb.classList.remove('open'));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') lb.classList.remove('open'); });
+</script>
+</body>
+</html>
